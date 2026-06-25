@@ -1,0 +1,16 @@
+[Unit]
+Description=Audio Pipeline Orchestrator
+After=network.target
+
+[Service]
+Type=simple
+User=dk-audio-machine
+WorkingDirectory=/home/dk-audio-machine/audio-pipeline/backend
+Environment="PATH=/home/dk-audio-machine/audio-pipeline/backend/venv/bin"
+ExecStart=/home/dk-audio-machine/audio-pipeline/backend/venv/bin/python3 orchestrator_server.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+

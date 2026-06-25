@@ -1,0 +1,45 @@
+# Vast.ai credentials
+backend/vastai.config
+backend/vast_generated_key
+backend/vast_generated_key.pub
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Generated audio files
+*.wav
+*.mp3
+*.flac
+backend/generated_audio.wav
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
+
+# Secrets & SSH keys
+*.pem
+*.key
+azure-machine.txt
+audio-pipeline-deploy.tar.gz
+.env
+.env.local
+*.env

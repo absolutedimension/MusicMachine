@@ -1,0 +1,14 @@
+[Unit]
+Description=Avatar Orchestrator Backend
+After=network.target
+
+[Service]
+User=azureuser
+Group=azureuser
+WorkingDirectory=/home/azureuser/app/backend
+Environment="PATH=/home/azureuser/app/backend/venv/bin"
+ENVIRONMENT=production
+ExecStart=/home/azureuser/app/backend/venv/bin/python3 orchestrator_server.py
+
+[Install]
+WantedBy=multi-user.target
